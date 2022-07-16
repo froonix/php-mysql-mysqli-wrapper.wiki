@@ -1,0 +1,1 @@
+[php-mysql-mysqli-wrapper](https://github.com/froonix/php-mysql-mysqli-wrapper/wiki) wiki
