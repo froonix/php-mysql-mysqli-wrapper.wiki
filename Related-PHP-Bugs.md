@@ -1,0 +1,1 @@
+* PHP Bug [#8978](https://github.com/php/php-src/issues/8978) (Workaround: [a4f5ff0](https://github.com/froonix/php-mysql-mysqli-wrapper/commit/a4f5ff084e2ecc38b9c4228ae1e08cd9f94b5286))
